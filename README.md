@@ -1,6 +1,6 @@
 <div align="center">
 
-# ⚡ VidyutIQ
+# VidyutIQ
 ### Campus Energy Intelligence & Interactive 3D Digital Twin
 
 **Active application: `Frontend/`. Root npm commands launch this application.**
